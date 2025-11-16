@@ -33,20 +33,19 @@ import Lifting from './Day-11/Lifting-State'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 
+{/* /* {
+<RandomNumber />
+<Example /> 
+/* <Todo /> */
 
-{/* <RandomNumber /> */}
-{/* <Example /> */}
+/* <Profile /> *
+/* <Timer /> */
+/* < Practise /> */
+// * < BasicEffects />
+// <CounterEffect />
+// <FetchDataEffects />
 
-{/* <Todo /> */}
-
-{/* <Profile /> */}
-{/* <Timer /> */}
-{/* < Practise /> */}
-{/* < BasicEffects />
-<CounterEffect />
-<FetchDataEffects /> */}
-
-< ProgressBar />
-{/* < Lifting /> */}
+// < ProgressBar /> */}} */}
+/* < Lifting /> */
   </StrictMode>,
 )
